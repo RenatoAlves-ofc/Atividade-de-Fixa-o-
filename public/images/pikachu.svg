@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Pikachu</title>
+  <desc id="desc">Avatar estilizado do personagem Pikachu.</desc>
+  <rect width="240" height="240" rx="28" fill="#f7d431" />
+  <path d="M80 44 L58 10 L102 36 Z" fill="#2e2e2e" />
+  <path d="M160 44 L182 10 L138 36 Z" fill="#2e2e2e" />
+  <circle cx="120" cy="108" r="58" fill="#ffd84e" />
+  <circle cx="98" cy="104" r="7" fill="#2e2e2e" />
+  <circle cx="142" cy="104" r="7" fill="#2e2e2e" />
+  <circle cx="84" cy="130" r="10" fill="#dd3f3f" />
+  <circle cx="156" cy="130" r="10" fill="#dd3f3f" />
+  <path d="M103 126 Q120 143 137 126" stroke="#8b5e1f" stroke-width="6" fill="none" stroke-linecap="round" />
+  <rect x="56" y="168" width="128" height="42" rx="14" fill="#2e2e2e" />
+  <text x="120" y="194" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#ffd84e">PIKACHU</text>
+</svg>

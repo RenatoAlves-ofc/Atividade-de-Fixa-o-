@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Mario</title>
+  <desc id="desc">Avatar estilizado do personagem Mario.</desc>
+  <rect width="240" height="240" rx="28" fill="#d73b2b" />
+  <circle cx="120" cy="98" r="56" fill="#ffd4b2" />
+  <rect x="56" y="36" width="128" height="34" rx="16" fill="#c61f1f" />
+  <rect x="95" y="49" width="50" height="18" rx="4" fill="#ffffff" />
+  <text x="120" y="63" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#c61f1f">M</text>
+  <path d="M82 108 Q120 138 158 108" fill="#5a2f1d" />
+  <circle cx="100" cy="94" r="6" fill="#2e1a10" />
+  <circle cx="140" cy="94" r="6" fill="#2e1a10" />
+  <rect x="70" y="158" width="100" height="54" rx="18" fill="#2b5fb8" />
+  <text x="120" y="191" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">MARIO</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Sonic</title>
+  <desc id="desc">Avatar estilizado do personagem Sonic.</desc>
+  <rect width="240" height="240" rx="28" fill="#1667d9" />
+  <path d="M44 86 L90 36 L104 84 Z" fill="#0f4fab" />
+  <path d="M196 86 L150 36 L136 84 Z" fill="#0f4fab" />
+  <circle cx="120" cy="106" r="58" fill="#1d79f2" />
+  <ellipse cx="120" cy="124" rx="44" ry="34" fill="#ffd8b2" />
+  <circle cx="101" cy="102" r="7" fill="#0b234f" />
+  <circle cx="139" cy="102" r="7" fill="#0b234f" />
+  <path d="M95 132 Q120 150 145 132" stroke="#9f4f1f" stroke-width="6" fill="none" stroke-linecap="round" />
+  <rect x="62" y="166" width="116" height="44" rx="15" fill="#f6c53d" />
+  <text x="120" y="194" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#0f4fab">SONIC</text>
+</svg>
