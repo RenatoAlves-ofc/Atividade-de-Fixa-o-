@@ -5,17 +5,17 @@ function App() {
     {
       nome: "Mario",
       descricao: "Encanador mais famoso dos videogames.",
-      imagem: "/images/mario.svg",
+      imagem: "/images/mario.png",
     },
     {
       nome: "Sonic",
       descricao: "O ourico mais rapido do mundo.",
-      imagem: "/images/sonic.svg",
+      imagem: "/images/sonic.png",
     },
     {
       nome: "Pikachu",
       descricao: "Pokemon do tipo eletrico.",
-      imagem: "/images/pikachu.svg",
+      imagem: "/images/pikachu.png",
     },
   ];
 
